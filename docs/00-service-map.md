@@ -1,7 +1,8 @@
 ### Services
 - payment-service - ride cost calculation, external payment gateways
 - auth-service - login, authentication, authorization from end-user / driver perspective
-- trip-service - ride allocation, proximity detection, estimate ride time
+- proximity-service - pings from drivers, search for drivers in closest radius
+- trip-service - ride allocation, estimate ride time
 
 ####
 - postgres for all services
