@@ -4,7 +4,7 @@
 - proximity-service - pings from drivers, search for drivers in closest radius
 - trip-service - ride allocation, estimate ride time
 
-#### Database
+### Database
 - postgres for all services
 
 ### Communication
