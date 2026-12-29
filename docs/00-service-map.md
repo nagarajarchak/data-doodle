@@ -12,11 +12,3 @@
 - REST - external APIs
 - gRPC - inter-service communication
 
-### Events
-
-| Event | Producer | Consumer | Key | Topic |
-| --- | --- | --- | --- | --- |
-| RideRequested | trip-service | rate-service  | `trip_id` | `trip` |
-| RideProgress | trip-service |  |  | `trip` |
-| DriverLocation             | proximity-service             | trip-service | `driver_id` | `proximity`       |
-
