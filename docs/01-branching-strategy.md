@@ -9,6 +9,7 @@
 - `docs/*` - feature branch for documentation update
 - `feature/*` - any new feature under development
 - `bugfix/*` - bug fixes for existing features
+- `chore/*` - utility changes like creating service folders, repo structure, cosmetic modifications and adding boilerplate code
 
 ### Merging Flow
 
